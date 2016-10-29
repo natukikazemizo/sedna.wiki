@@ -15,7 +15,6 @@ Get .blend file from this site](https://bowlroll.net/file/118150)
 この作業は2017/04ごろまで継続予定 
 
 * [基本情報](basicInfo)
-* [目的](purpose)
 * [目標](aim)
 * [キャラクター](char)
 * [使用技術](Technology)
