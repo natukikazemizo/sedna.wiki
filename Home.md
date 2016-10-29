@@ -17,8 +17,7 @@ Get .blend file from this site](https://bowlroll.net/file/118150)
 |ページ|内容|
 |---|---|
 |[基本情報](basicInfo)|開発環境等を列挙しています|
-|[目標](aim)|目標と開発方針を掲げています|
-|[キャラクター](char)|.blendファイル内のキャラクターを紹介しています|
+|[目標と開発方針](AimAndPolicy)|目標を開発方針に沿って実現しようとしています|
 |[データ構造](Structure)|構成ファイルおよび.blendファイルのデータ構造を説明します|
 |[使用技術](Technology)|本プロジェクトの.blendファイルで利用している技術を紹介します|
 |[FAQ](FAQ)|FAQです|
