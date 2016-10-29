@@ -25,7 +25,6 @@ http://www.blender3d.biz/
 ||General Editor:斉藤 康毅|
 ||Translator:長尾 高弘|
 |アニメーターズ・サバイバルキット|Author:リチャード・ウィリアムズ|
-||アニメで見た空と雲のある風景の描き方|
-||Author:Bamboo|
+|アニメで見た空と雲のある風景の描き方|Author:Bamboo|
 |定本 ヒッチコック 映画術|Author:トリュフォー|
 ||Translator:山田宏一 蓮實重彥|
