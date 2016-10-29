@@ -1,6 +1,6 @@
 # データ構造
 ## ファイル構成
-*  [Sedna.blend](#Sedna)  
+*  [Sedna.blend](#Sedna.blend)  
    プロジェクトの本体
 *  Readme.txt 
    このファイル。  
@@ -9,9 +9,9 @@
  * hachings  
    0000.png～0008.png ハッチングのためのTexture  
  * textures  
-   各種テクスチャが入っています。
+   各種テクスチャが入っています。  
 
-#Sedna
+## <a name="Sedna.blend"> Sedna.blend
 ###キャラクター
 * Jody(Jodie)  
       女性型 8等身
