@@ -1,3 +1,4 @@
+# 目標 Aim
 1.短編アニメーションの作成。  
 Create Animated Short Film.  
 2.プロジェクトを公開することによる、 私のBlender/SE技術の向上。  
