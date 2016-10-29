@@ -8,3 +8,15 @@ The improvement of my skill of Blender & System Development.
 When it was impossible of development continuously for some reason,  
 I hope that somebody making NEXT VISION of my DREAM on Blender file.
 
+# 開発方針 Policy
+1. pythonでデータを扱いやすくしたり、  
+    英語圏のユーザに使用してもらいやすくするために、  
+    全ての部品に平易で適切な英語を使用する  
+    *  達成率:60%
+2. 修正/流量しやすくするためと、情報を一元管理するために、  
+    リグ/Mesh/Action等のデータ要素の  
+    結合度低下及び凝集度向上を図る。  
+    *  達成率:30%  
+3. 自動テスト技術の導入。
+   修正後の動作確認の自動化  
+    *  達成率:5%  
