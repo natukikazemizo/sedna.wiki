@@ -1,1 +1,1 @@
-[基本情報](basicInfo)/[目標](aim)/[キャラクター](char)/[使用技術](Technology)
+[Home](Home)/[基本情報](basicInfo)/[目標](aim)/[キャラクター](char)/[使用技術](Technology)
