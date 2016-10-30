@@ -1,6 +1,6 @@
 # 履歴 History
 
-2016.10.23 Sun Ver 0.10 公開予定
+2016.10.23 Sun Ver 0.10 公開
  - Readme.txtの情報を絞り、冗長な情報を
    https://github.com/natukikazemizo/sedna/wiki
    に移動させました。  
