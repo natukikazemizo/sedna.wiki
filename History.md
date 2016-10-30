@@ -4,6 +4,7 @@
  - Readme.txtの情報を絞り、冗長な情報を
    https://github.com/natukikazemizo/sedna/wiki
    に移動させました。  
+ - 操作性向上のために、足首、腰、胸のコントロールボーンの原点からの半径を長くしました。
 
 2016.10.23 Sun Ver 0.09 公開
  - Jodyの上半身と下半身のコントロールボーンを
