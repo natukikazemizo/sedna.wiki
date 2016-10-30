@@ -2,7 +2,7 @@
  - プロジェクト名:Sedna（セドナ）
  - 製作者:natukikazemizo(ナツキカゼミゾ)
  - 種別:.blenderファイル
- - 開発環境:Blender v2.78 Windows 10(64bit)
+ - 開発環境:Blender v2.78a Windows 10(64bit)
  - 動作環境:開発環境以外では、未検証
  - 最終更新日:2016.10.23
  - ファイル名:Sedna.blend
