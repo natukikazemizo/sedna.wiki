@@ -24,3 +24,4 @@ Get .blend file from this site](https://bowlroll.net/file/118150)
 |[参考情報](Reference)|本プロジェクトの作成のために利用した参考情報です|
 |[周辺ツール](Tools)|本プロジェクトを作成するのに利用したツールを紹介します|
 |[リリース履歴](History)|本プロジェクトの履歴です|
+|[Tips](Tips)|2Dアニメ風表現のためのノウハウ集です|
