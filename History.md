@@ -1,6 +1,8 @@
 # 履歴 History
 
-2016.10.23 Sun Ver 0.10 公開
+2016.11.06 Sun 作者風邪のため、リリースお休み
+
+2016.10.30 Sun Ver 0.10 公開
  - Readme.txtの情報を絞り、冗長な情報を
    https://github.com/natukikazemizo/sedna/wiki
    に移動させました。  
