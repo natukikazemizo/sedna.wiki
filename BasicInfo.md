@@ -7,5 +7,5 @@
  - 最終更新日:[History](History)参照
  - ファイル名:Sedna.blend
  - ウェブ:http://pixiv.me/natukikazemizo
- - E-mail:非公開
+ - E-mail:forsedna@yahoo.co.jp
  - twitter:https://twitter.com/natukikazemizo
