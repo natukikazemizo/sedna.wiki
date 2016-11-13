@@ -1,5 +1,9 @@
 # 履歴 History
 
+2016.11.11 Historyの利用停止
+
+Version 0.11以降は、[issues](https://github.com/natukikazemizo/sedna/issues/)で管理予定  
+
 2016.11.06 Sun 作者風邪のため、リリースお休み
 
 2016.10.30 Sun Ver 0.10 公開
