@@ -3,8 +3,8 @@
 ![Strange Walk 002](blob/master/picts/5555_gif_animations/Walk_Strange_002.gif?raw=true)
 ![Elation Walk](blob/master/picts/5555_gif_animations/Walk_Elation.gif?raw=true)
 
-[.blend ファイルを含む.zipファイルのダウンロードはこちらから  
-Get .blend file from this site](https://bowlroll.net/file/118150)
+[Ver0.11 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
+Get .blend file from this site](https://bowlroll.net/file/120236)
 
 ## 現在の作業：
 1. 古典的なアニメの表現に耐えうる、シンプルなリグ・メッシュの作成  
