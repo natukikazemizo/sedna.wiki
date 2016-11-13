@@ -9,3 +9,7 @@
  - ウェブ:http://pixiv.me/natukikazemizo
  - E-mail:forsedna@yahoo.co.jp
  - twitter:https://twitter.com/natukikazemizo
+
+#タイトルの変遷
+natukikazemizo(Ver0.06以降～現在)
+Sedna (Ver0.05まで）
