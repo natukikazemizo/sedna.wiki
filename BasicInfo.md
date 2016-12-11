@@ -11,6 +11,6 @@
  - twitter:https://twitter.com/natukikazemizo
 
 #タイトルの変遷
-セルルック動画.blendファイル(Ver0.14以降～現在）  
+セルルック動画用.blendファイル(Ver0.14以降～現在）  
 2Dアニメ風表現のための.blendファイル(Ver0.06～Ver0.13)  
 Sedna (Ver0.05まで）
