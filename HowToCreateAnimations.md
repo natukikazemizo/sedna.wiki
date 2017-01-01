@@ -11,6 +11,8 @@
 ![Posing](images/SelectAction.PNG)
 
 ### 1フレーム目のポーズを作ります
+[参考](CtrlBones)
+
 
 ### 9フレーム目に1フレーム目のポーズを反転コピーします
 
