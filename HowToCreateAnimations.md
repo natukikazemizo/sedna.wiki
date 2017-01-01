@@ -36,6 +36,7 @@ END_FRAME = 8
 ![Hair Counter Action](images/Run_Hair_Pose.PNG)
 
 ### チェック・修正します
+![Check Before](images/CreateRun_Check_0000.png)
 
 
 ### モデリングします
