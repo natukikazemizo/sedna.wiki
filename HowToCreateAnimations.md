@@ -8,16 +8,16 @@
 
 ![Posing](images/Layout_Posiong_All.PNG)
 
-### Frame1のポーズを作ります
+### エクストリーム(Frame1)のポーズを作ります
 [参考:CtrlBones](CtrlBones)
 
 ![Run Frame1](images/CreateRun_Frame1.PNG)
 
-### Frame9にFrame1のポーズを反転コピーします  
+### エクストリーム(Frame9)にFrame1のポーズを反転コピーします  
 Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 ![Run Frame9](images/CreateRun_Frame9.PNG)
 
-### Frame5のポーズを作ります
+### パッシングポジション(Frame5)のポーズを作ります
 ![Run Frame5](images/CreateRun_Frame5.PNG)
 
 ### 中割りをします
