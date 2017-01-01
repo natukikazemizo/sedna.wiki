@@ -17,7 +17,8 @@
 Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 ![Run Frame9](images/CreateRun_Frame9.PNG)
 
-### Frame1のポーズを作ります
+### Frame5のポーズを作ります
+![Run Frame5](images/CreateRun_Frame5.PNG)
 
 ### 中割りをします
 
