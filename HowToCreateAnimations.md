@@ -11,9 +11,10 @@
 ### 1フレーム目のポーズを作ります
 [参考:CtrlBones](CtrlBones)
 
-![Posing](images/CreateRun_Frame1.PNG)
+![Run Frame1](images/CreateRun_Frame1.PNG)
 
 ### 9フレーム目に1フレーム目のポーズを反転コピーします
+![Run Frame9](images/CreateRun_Frame9.PNG)
 
 ### 5フレーム目のポーズを作ります
 
