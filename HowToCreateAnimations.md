@@ -21,18 +21,22 @@ Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 ![Run Frame5](images/CreateRun_Frame5.PNG)
 
 ### 中割りをします
+![Run Frame4 take0](images/CreateRun_Frame4_before.PNG)  
+![Run Frame4 take1](images/CreateRun_Frame4_after.PNG)  
+![Run Frame4 take2](images/CreateRun_Frame4_after_02.PNG)  
 
 ### ポーズの左右反転コピーを実施します。  
-flip_next_paste_pose.py  
-で
+flip_next_paste_pose.py で
 START_FRAME = 1  
 END_FRAME = 8  
-でを実行する。
-![Run Frame5](images/flip_nest_paste.PNG)
+を指定し，実行する。  
+![flip_next_paset_pose](images/flip_nest_paste.PNG)
+
+### 髪のカウンターアクションを設定します
+
 
 ### チェック・修正します
 
-### 髪のカウンターアクションを設定します
 
 ### モデリングします
 
