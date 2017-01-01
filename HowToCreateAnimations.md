@@ -45,8 +45,11 @@ END_FRAME = 8
 
 
 ### 動画編集ソフトでアニメGifファイル化します
+![png files](images/CreateRun_PNGS.PNG)
 
 ### 動画は完成
+![run](animations/RunFury.gif)
+
 
 ### Actionの保存に関する注意点
 
