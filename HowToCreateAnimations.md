@@ -33,7 +33,7 @@ END_FRAME = 8
 ![flip_next_paset_pose](images/flip_nest_paste.PNG)
 
 ### 髪のカウンターアクションを設定します
-
+![Hair Counter Action](images/Run_Hair_Pose.PNG)
 
 ### チェック・修正します
 
