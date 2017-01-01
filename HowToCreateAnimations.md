@@ -4,4 +4,4 @@
 ![Posing](images/Layout_Posing.PNG)
 
 
-![Posing](images/Layout_Posing_All.PNG)
+![Posing](images/Layout_Posiong_All.PNG)
