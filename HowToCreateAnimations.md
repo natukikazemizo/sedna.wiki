@@ -22,7 +22,8 @@ Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 
 ### 中割りをします
 
-### スクリプトを実行します
+### ポーズの左右反転コピーを実施します。
+![Run Frame5](images/flip_nest_paste.PNG)
 
 ### チェック・修正します
 
