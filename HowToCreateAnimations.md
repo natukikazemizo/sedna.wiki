@@ -8,15 +8,16 @@
 
 ![Posing](images/Layout_Posiong_All.PNG)
 
-### 1フレーム目のポーズを作ります
+### Frame1のポーズを作ります
 [参考:CtrlBones](CtrlBones)
 
 ![Run Frame1](images/CreateRun_Frame1.PNG)
 
-### 9フレーム目に1フレーム目のポーズを反転コピーします
+### Frame9にFrame1のポーズを反転コピーします  
+Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 ![Run Frame9](images/CreateRun_Frame9.PNG)
 
-### 5フレーム目のポーズを作ります
+### Frame1のポーズを作ります
 
 ### 中割りをします
 
