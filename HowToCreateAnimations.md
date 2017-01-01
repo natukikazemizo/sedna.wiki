@@ -37,9 +37,12 @@ END_FRAME = 8
 
 ### チェック・修正します
 ![Check Before](images/CreateRun_Check_0000.png)
+![Check After](images/CreateRun_Check_0010.png)
 
+### レンダリングします
+![Check Before](images/Layout_Rendering.PNG)
+![Check After](images/Layout_Rendering_All.PNG)
 
-### モデリングします
 
 ### 動画編集ソフトでアニメGifファイル化します
 
