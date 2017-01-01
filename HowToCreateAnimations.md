@@ -22,7 +22,12 @@ Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
 
 ### 中割りをします
 
-### ポーズの左右反転コピーを実施します。
+### ポーズの左右反転コピーを実施します。  
+flip_next_paste_pose.py  
+で
+START_FRAME = 1  
+END_FRAME = 8  
+でを実行する。
 ![Run Frame5](images/flip_nest_paste.PNG)
 
 ### チェック・修正します
