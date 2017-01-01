@@ -3,7 +3,7 @@
 一歩辺り8フレーム1周期で16フレームの走るアニメーションの作り方を説明します。
 
 ### Layout:Posingを選択します。
-![Posing](images/Layout_Posing.PNG)
+![Select Posing](images/Layout_Posing.PNG)
 
 
 ![Posing](images/Layout_Posiong_All.PNG)
@@ -11,6 +11,7 @@
 ### 1フレーム目のポーズを作ります
 [参考:CtrlBones](CtrlBones)
 
+![Posing](images/CreateRun_Frame1.PNG)
 
 ### 9フレーム目に1フレーム目のポーズを反転コピーします
 
