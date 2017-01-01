@@ -6,10 +6,6 @@
 
 ![Posing](images/Layout_Posiong_All.PNG)
 
-### Actionに適切な名称を与えます
-
-![Posing](images/SelectAction.PNG)
-
 ### 1フレーム目のポーズを作ります
 [参考:CtrlBones](CtrlBones)
 
@@ -32,10 +28,9 @@
 
 ### 動画は完成
 
-### データの保存
+### Actionの保存に関する注意点
 
 ### 制限事項
-
 
 
 
