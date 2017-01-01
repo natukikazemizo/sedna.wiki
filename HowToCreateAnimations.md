@@ -51,15 +51,3 @@ END_FRAME = 8
 ![run](animations/RunFury.gif)
 
 
-### NLAエディターとActionの保存に関する注意点
-![png files](images/NLA_Editor.PNG)
-
-
-
-
-
-
-
-
-
-
