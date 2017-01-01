@@ -5,3 +5,10 @@
 
 
 ![Posing](images/Layout_Posiong_All.PNG)
+
+### Actionに適切な名称を与えます
+
+![Posing](images/SelectAction.PNG)
+
+
+
