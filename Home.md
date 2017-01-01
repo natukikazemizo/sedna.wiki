@@ -1,5 +1,5 @@
 # セルルック動画用.blendファイルのためのWiki
-![前傾で走るテスト](animations/Walk_FTilt.gif?raw=true)
+![test](images/test.png)
 ![Version 0.11](blob/master/picts/0010_titles/Sedna_V0011.png?raw=true)
 ![Strange Walk 002](blob/master/picts/5555_gif_animations/StealWalk_0030.gif?raw=true)
 ![Elation Walk](blob/master/picts/5555_gif_animations/Walk_Elation.gif?raw=true)
