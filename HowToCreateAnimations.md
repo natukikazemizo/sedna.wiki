@@ -1,6 +1,6 @@
 # アニメーションの作り方
 ## この項の内容  
-一歩辺り8フレーム1周期で16フレームの走るアニメーションの作り方を説明します。
+一歩で8フレーム1周期で16フレームの走るアニメーションの作り方を説明します。
 
 ### Layout:Posingを選択します。
 ![Select Posing](images/Layout_Posing.PNG)
@@ -14,7 +14,7 @@
 ![Run Frame1](images/CreateRun_Frame1.PNG)
 
 ### エクストリーム(Frame9)にFrame1のポーズを反転コピーします  
-Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V]
+Frame1のポーズをコピー→Frame9を選択して[Ctrl + Shift + V](左右反転コピー)
 ![Run Frame9](images/CreateRun_Frame9.PNG)
 
 ### パッシングポジション(Frame5)のポーズを作ります
