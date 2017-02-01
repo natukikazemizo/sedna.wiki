@@ -1,7 +1,9 @@
 # セルルック動画用.blendファイルのためのWiki
 ![Version 0.16](wiki/animations/JumpToon.gif)
 ![Version 0.11](blob/master/picts/0010_titles/Sedna_V0011.png?raw=true)
-[その他のサンプルGifアニメーション](Sample_GifAnimation)
+  
+[その他のサンプルGifアニメーション]  
+(Sample_GifAnimation)
 [Ver0.18 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/127072)
 
