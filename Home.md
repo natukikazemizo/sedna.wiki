@@ -4,11 +4,10 @@
   
 ***
 
-[その他のサンプルGifアニメーション]  
+[その他のサンプルGifアニメーション](Sample_GifAnimation)    
 
 ***
 
-(Sample_GifAnimation)  
 [Ver0.18 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/127072)
 
