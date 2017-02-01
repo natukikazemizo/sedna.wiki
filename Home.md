@@ -1,5 +1,5 @@
 # セルルック動画用.blendファイルのためのWiki
-![Version 0.16](natukikazemizo/sedna/wiki/animations/JumpToon.gif)
+![Version 0.16](wiki/animations/JumpToon.gif)
 
 [Ver0.18 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/127072)
