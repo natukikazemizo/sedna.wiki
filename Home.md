@@ -8,8 +8,8 @@
 
 ***
 
-[Ver0.18 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
-Get .blend file from this site](https://bowlroll.net/file/127072)
+[Ver0.19 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
+Get .blend file from this site](https://bowlroll.net/file/127687)
 
 ## 現在の作業：
 1. 古典的なアニメの表現に耐えうる、シンプルなリグ・メッシュの作成  
