@@ -151,31 +151,6 @@
 ******************************
 ### Python 3ソース            
 ******************************
- - clone_rotations.py  
-     作成保留中
- - copy_Bone_constraints.py  
-     Armature間でBoneのConstraintsをコピーします。  
-     ただし、CopyIK,CopyRotationの二種類のConstraintsのコピーにしか  
-     対応していません。  
- - copy_bone_limits.py  
-     Armature間でBoneのIK関連のLimitとStretchをコピーします。  
- - ctrl_handlers.py  
-     1フレームに一回呼び出されて、テキストオブジェクトを制御しています。  
-     今後各種機能を追加する可能性があります。  
- - edit_Fcurves  
-     fcurvesのコピーをするのに利用しました。  
- - flip_back_paste_pose.py  
-     歩き/走りのモーション作成が少し楽になるスクリプトです。  
-     17-32フレームのポーズを左右反転して1-16フレームにコピーします。  
-     最後に1フレーム目のポーズを33フレーム目にコピーします。  
- - flip_next_paste_pose.py  
-     歩き/走りのモーション作成が少し楽になるスクリプトです。  
-     1-16フレームのポーズを左右反転して17-32フレームにコピーします。  
-     最後に1フレーム目のポーズを33フレーム目にコピーします。  
- - move_keys  
-     遅延の動きを実現するための試作ソースです。  
- - mute_IK  
-     Pose Modeで選択されたボーンに含まれるIKを無効（mute状態）にします。  
- - rename_bone.py  
-     選択したボーンの名称の頭に"Pose."をつけます。  
 
+https://github.com/natukikazemizo/sedna/tree/master/Sedna/src/python
+こちらを参照してください。
