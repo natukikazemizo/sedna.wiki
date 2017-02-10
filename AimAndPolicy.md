@@ -20,3 +20,18 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
 3. 自動テスト技術の導入。
    修正後の動作確認の自動化  
     *  達成率:5%  
+
+# ネーミング規約 Naming Rules
+## オブジェクト全般 Objects
+ * 英語を使用する。
+
+## ボーン
+ * ターゲットボーン  
+  末尾に_Tをつける。
+ * ドライバボーン  
+  末尾に_Dをつける。
+
+
+
+
+
