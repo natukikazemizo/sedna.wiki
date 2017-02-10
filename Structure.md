@@ -17,8 +17,6 @@
 ********************
 * Jody(Jodie)  
       女性型 8等身  
-* Albatrus  
-      女性型 4等身
 * SD_Albatrus  
       女性型 2等身
 * Nothern  
@@ -51,11 +49,13 @@
      中程度の身長キャラの顔を修正するのに活用している。  
      `残念ながらVer0.04リリース時点では膝ばかり映っている`
  - Animation  
-     アニメの映像部分の作成/テスト用  
+     Actionの整理用  
+ - Camera  
+     カメラ位置の操作用
  - Compositing  
      コンポジット用  
     `とても恥ずかしい話なのですが、Ver0.05までモデリング用に使ってました`  
- - Drivers Edit  
+ - Drivers Editing  
      ドライバの開発用  
  - Game Logic  
      ゲーム開発用  
@@ -68,7 +68,11 @@
      実写の動きを取り込む際に利用するらしい  
  - Node Editing  
      ノードの開発用  
- - Posing  
+ - Posing Body  
+ - Posing ClothWave  
+ - Posing Face  
+ - Posing Hair  
+ - Posing Hands  
      ポージング用  
  - Rendering  
      アニメーションのレンダリング用  
