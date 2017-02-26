@@ -1,6 +1,6 @@
 # 目標 Aim
-1. 短編アニメーションの作成。  
-Create Animated Short Film.  
+1. 「絵を動かすこと」をテーマにした短編アニメーション群の作成。  
+Create Animated Short Films of Animate Picture.  
 2. プロジェクトを公開することによる、 私のBlender/SE技術の向上。  
 The improvement of my skill of Blender & System Development.  
 3. 私が何らかの理由で開発継続不能になった際に、  
