@@ -1,5 +1,5 @@
 # サンプルGifアニメ
-[最新ファイルはこちら](../sedna/tree/master/picts/5555_gif_animations)
+[最新ファイルはこちら](../tree/master/picts/5555_gif_animations)
 
 
 ![Version 0.15](../wiki/animations/Walk_FTilt.gif)
