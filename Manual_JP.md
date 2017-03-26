@@ -1,4 +1,4 @@
 # マニュアル(日本語版)
 
-[アニメーションの作り方](HowToCreateAnimations)
+* [アニメーションの作り方](HowToCreateAnimations)
 
