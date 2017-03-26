@@ -10,8 +10,9 @@
  - E-mail:forsedna@yahoo.co.jp
  - twitter:https://twitter.com/natukikazemizo
 
-#タイトルの変遷
-セルルック動画用.blendファイル(Ver0.14以降～現在）  
+# タイトルの変遷
+β版セルルック動画用.blendファイル(Ver0.25以降(予定)～）
+セルルック動画用.blendファイル(Ver0.14以降～Ver0.24）  
 2Dアニメ風表現のための.blendファイル(Ver0.06～Ver0.13)  
 Sedna (Ver0.05まで）
 
