@@ -1,4 +1,4 @@
-# β版版古典的アニメ風.blendファイルのためのWiki
+# β版古典的アニメ風.blendファイルのためのWiki
 ![Jump](wiki/animations/JumpToon.gif)
 ![Version 0.21](blob/master/picts/0010_titles/Sedna_V0000_21.png.png?raw=true)
   
