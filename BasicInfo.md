@@ -11,7 +11,7 @@
  - twitter:https://twitter.com/natukikazemizo
 
 # タイトルの変遷
- - β版セルルック動画用.blendファイル(Ver0.25以降(予定)～）  
+ - β版古典的アニメ風.blendファイル(Ver0.25以降(予定)～）  
  - セルルック動画用.blendファイル(Ver0.14以降～Ver0.24）  
  - 2Dアニメ風表現のための.blendファイル(Ver0.06～Ver0.13)  
  - Sedna (Ver0.05まで）
