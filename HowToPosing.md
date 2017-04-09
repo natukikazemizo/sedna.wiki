@@ -36,6 +36,9 @@
 </tr>
 </table>
 
+![sideHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/sideHair.PNG?raw=true)
+
+
 * layers[2]
 <table>
 <tr>
@@ -47,6 +50,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[3]
 <table>
@@ -60,6 +66,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[4]
 <table>
 <tr>
@@ -71,6 +80,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[5]
 <table>
@@ -84,6 +96,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[6]
 <table>
 <tr>
@@ -95,6 +110,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[7]
 <table>
@@ -108,6 +126,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[8]
 <table>
 <tr>
@@ -119,6 +140,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[9]
 <table>
@@ -132,6 +156,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[10]
 <table>
 <tr>
@@ -143,6 +170,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[11]
 <table>
@@ -156,6 +186,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[12]
 <table>
 <tr>
@@ -167,6 +200,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[13]
 <table>
@@ -180,6 +216,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[14]
 <table>
 <tr>
@@ -191,6 +230,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 * layers[15]
 <table>
@@ -204,7 +246,40 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[16]
+<table>
+<tr>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+<tr>
+<td>○</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+</table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[17]
+<table>
+<tr>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+<tr>
+<td></td><td>○</td><td></td><td></td><td></td><td></td><td></td><td></td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+</table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[18]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -216,7 +291,10 @@
 </tr>
 </table>
 
-* layers[17]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[19]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -228,7 +306,10 @@
 </tr>
 </table>
 
-* layers[18]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[20]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -240,7 +321,10 @@
 </tr>
 </table>
 
-* layers[19]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[21]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -252,7 +336,10 @@
 </tr>
 </table>
 
-* layers[20]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[22]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -264,7 +351,25 @@
 </tr>
 </table>
 
-* layers[21]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[23]
+<table>
+<tr>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+<tr>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td>
+<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+</tr>
+</table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[24]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -276,7 +381,10 @@
 </tr>
 </table>
 
-* layers[22]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[25]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -288,7 +396,10 @@
 </tr>
 </table>
 
-* layers[23]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[26]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -300,7 +411,10 @@
 </tr>
 </table>
 
-* layers[24]
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
+* layers[27]
 <table>
 <tr>
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
@@ -312,41 +426,8 @@
 </tr>
 </table>
 
-* layers[25]
-<table>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-</tr>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-<td></td><td></td><td></td><td></td><td>○</td><td></td><td></td><td></td>
-</tr>
-</table>
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
 
-* layers[26]
-<table>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-</tr>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-<td></td><td></td><td></td><td></td><td></td><td>○</td><td></td><td></td>
-</tr>
-</table>
-
-* layers[27]
-<table>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan = "2">
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-</tr>
-<tr>
-<td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
-<td></td><td></td><td></td><td></td><td></td><td></td><td>○</td><td></td>
-</tr>
-</table>
 
 * layers[28]
 <table>
@@ -360,6 +441,9 @@
 </tr>
 </table>
 
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
+
 * layers[29]
 <table>
 <tr>
@@ -371,6 +455,9 @@
 <td></td><td></td><td></td><td></td><td></td><td>○</td><td></td><td></td>
 </tr>
 </table>
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+
 
 
 * layers[30]
@@ -384,6 +471,9 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td>○</td><td></td>
 </tr>
 </table>
+
+
+![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
 
 
 
