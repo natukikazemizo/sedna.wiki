@@ -1,12 +1,12 @@
 # ポージングの仕方
 ## 基本的な使い方
-* Jody_Armature を Pose Mode で操作することにより，ポージングをします
-* ボーンの位置を元に戻すには，ポージングモードで，ボーンを選択して Alt + G
+* Jody_Armature を Pose Mode で操作することにより，ポージングをします。
+* ボーンの位置を元に戻すには，ポージングモードで，ボーンを選択して Alt + G を押下。
 * コントロールボーンの色  
-緑色のボーンは右半身のコントロール用です  
-赤色のボーンは左半身のコントロール用です
-緑赤のボーンは正中線のコントロール用です  
-黄色のボーンは正中線上のオブジェクトのコントロール用です  
+緑色のボーンは右半身のコントロール用です。  
+赤色のボーンは左半身のコントロール用です。
+緑赤のボーンは正中線のコントロール用です。  
+黄色のボーンは正中線上のオブジェクトのコントロール用です。  
 ![CtrlBoneColors](../blob/master/picts/6000_manual/0010_posing/0010_basic/CtrlBoneColors.PNG?raw=true)
 ## Armature Layer
 * layers[0]
@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-前髪のコントロールボーンです  
+前髪のコントロールボーンです。  
 ![frontHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/frontHair.PNG?raw=true)
 
 * layers[1]
@@ -36,7 +36,8 @@
 </tr>
 </table>
 
-側面の髪のコントロールボーンです  
+側面の髪のコントロールボーンです。  
+現在未使用です。  
 ![sideHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/sideHair.PNG?raw=true)
 
 
@@ -52,7 +53,7 @@
 </tr>
 </table>
 
-後ろ髪のコントロールボーンです
+後ろ髪のコントロールボーンです。
 ![backHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/backHair.PNG?raw=true)
 
 
@@ -68,7 +69,8 @@
 </tr>
 </table>
 
-アホ毛のコントロールボーンです
+アホ毛のコントロールボーンです。  
+現在未使用です。  
 ![topHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/topHair.PNG?raw=true)
 
 
@@ -84,8 +86,8 @@
 </tr>
 </table>
 
-髪と顎のボーンです
-ポージングでは使用しません
+髪と顎のボーンです。  
+ポージングでは使用しません。  
 ![headBones](../blob/master/picts/6000_manual/0010_posing/0020_Layers/headBones.PNG?raw=true)
 
 
@@ -101,7 +103,7 @@
 </tr>
 </table>
 
-未使用です
+未使用です。
 
 * layers[6]
 <table>
@@ -115,7 +117,7 @@
 </tr>
 </table>
 
-未使用です
+未使用です。
 
 * layers[7]
 <table>
@@ -129,7 +131,7 @@
 </tr>
 </table>
 
-未使用です
+未使用です。
 
 * layers[8]
 <table>
@@ -143,7 +145,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+スカート用のボーンです。  
+現在未使用です。
+![SkirtBones](../blob/master/picts/6000_manual/0010_posing/0020_Layers/SkirtBones.PNG?raw=true)
 
 
 * layers[9]
@@ -158,8 +162,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+地面の方向のコントロール用ボーンです。  
+![HorizonControl](../blob/master/picts/6000_manual/0010_posing/0020_Layers/HorizonControl.PNG?raw=true)
 
 * layers[10]
 <table>
@@ -173,7 +177,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+上半身のコントロール用ボーンです。  
+![upperBody](../blob/master/picts/6000_manual/0010_posing/0020_Layers/upperBody.PNG?raw=true)
 
 
 * layers[11]
@@ -188,7 +193,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+![lowerBody](../blob/master/picts/6000_manual/0010_posing/0020_Layers/lowerBody.PNG?raw=true)
 
 
 * layers[12]
