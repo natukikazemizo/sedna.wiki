@@ -19,6 +19,7 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
 </tr>
 </table>
+
 前髪のコントロールボーンです。  
 ![frontHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/frontHair.PNG?raw=true)
 
