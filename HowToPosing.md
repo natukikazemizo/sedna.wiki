@@ -193,7 +193,8 @@
 </tr>
 </table>
 
-![lowerBody](../blob/master/picts/6000_manual/0010_posing/0020_Layers/lowerBody.PNG?raw=true)
+両腕のコントロール用ボーンです。  
+![ctrlArms](../blob/master/picts/6000_manual/0010_posing/0020_Layers/ctrlArms.PNG?raw=true)
 
 
 * layers[12]
@@ -208,7 +209,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+両手で物を持つ場合に，左手で右手をコントロールするためのボーンです。  
+![ctrlAnotherHand_L](../blob/master/picts/6000_manual/0010_posing/0020_Layers/ctrlAnotherHand_L.PNG?raw=true)
 
 
 * layers[13]
@@ -223,7 +225,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+両手で物を持つ場合に，右手で左手をコントロールするためのボーンです。
+未実装です。
+![ctrlAnotherHand_R](../blob/master/picts/6000_manual/0010_posing/0020_Layers/ctrlAnotherHand_R.PNG?raw=true)
 
 
 * layers[14]
@@ -238,8 +242,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+現在未使用です。  
 
 * layers[15]
 <table>
@@ -253,7 +256,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。
 
 
 * layers[16]
@@ -268,7 +271,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+顔のコントロールボーンです。  
+![ctrlFace](../blob/master/picts/6000_manual/0010_posing/0020_Layers/ctrlFace.PNG?raw=true)
 
 
 * layers[17]
@@ -283,7 +287,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+舌のコントロールボーンです。  
+
+![ctrlToung](../blob/master/picts/6000_manual/0010_posing/0020_Layers/ctrlToung.PNG?raw=true)
 
 
 * layers[18]
@@ -298,8 +304,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+現在未使用です。  
 
 * layers[19]
 <table>
@@ -313,7 +318,10 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+顔のボーンです。  
+ポージングでは使いません。  
+
+![faceBones](../blob/master/picts/6000_manual/0010_posing/0020_Layers/faceBones.PNG?raw=true)
 
 
 * layers[20]
@@ -328,7 +336,10 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+舌のボーンです。  
+ポージングでは使用しません。  
+
+![toungBone](../blob/master/picts/6000_manual/0010_posing/0020_Layers/toungBone.PNG?raw=true)
 
 
 * layers[21]
@@ -343,7 +354,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+体のボーンです。  
+ポージングでは使用しません。  
+![bodyBones](../blob/master/picts/6000_manual/0010_posing/0020_Layers/bodyBones.PNG?raw=true)
 
 
 * layers[22]
@@ -358,8 +371,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+現在未使用です。
 
 * layers[23]
 <table>
@@ -373,7 +385,10 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+髪と服の波送りのコントロールボーンです。
+現在調整中です。
+
+![wave](../blob/master/picts/6000_manual/0010_posing/0020_Layers/wave.PNG?raw=true)
 
 
 * layers[24]
@@ -388,8 +403,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+現在未使用です。
 
 * layers[25]
 <table>
@@ -403,7 +417,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。
 
 
 * layers[26]
@@ -418,7 +432,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+下半身のコントロールボーンです。  
+
+![lowerBody](../blob/master/picts/6000_manual/0010_posing/0020_Layers/lowerBody.PNG?raw=true)
 
 
 * layers[27]
@@ -433,7 +449,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。  
 
 
 * layers[28]
@@ -448,7 +464,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。  
 
 
 * layers[29]
@@ -463,7 +479,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。  
 
 
 
@@ -480,7 +496,7 @@
 </table>
 
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+現在未使用です。  
 
 
 
@@ -495,4 +511,8 @@
 <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>○</td>
 </tr>
 </table>
+
+手足の指のコントロールボーンとドライバのスイッチボーンです。
+
+![switches](../blob/master/picts/6000_manual/0010_posing/0020_Layers/switches.PNG?raw=true)
 
