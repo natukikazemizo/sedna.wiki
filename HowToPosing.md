@@ -1,6 +1,6 @@
 # ポージングの仕方
 ## 基本的な使い方
-* Jody_Armature を Pose Mode で操作することにより，ポージングをします。
+* Jody_Armature を Pose Mode で操作することにより，ポージングをします
 * ボーンの位置を元に戻すには，ポージングモードで，ボーンを選択して Alt + G
 * コントロールボーンの色  
 緑色のボーンは右半身のコントロール用です  
@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-前髪のコントロールボーンです。  
+前髪のコントロールボーンです  
 ![frontHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/frontHair.PNG?raw=true)
 
 * layers[1]
@@ -36,6 +36,7 @@
 </tr>
 </table>
 
+側面の髪のコントロールボーンです  
 ![sideHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/sideHair.PNG?raw=true)
 
 
@@ -51,7 +52,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+後ろ髪のコントロールボーンです
+![backHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/backHair.PNG?raw=true)
 
 
 * layers[3]
@@ -66,7 +68,8 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+アホ毛のコントロールボーンです
+![topHair](../blob/master/picts/6000_manual/0010_posing/0020_Layers/topHair.PNG?raw=true)
 
 
 * layers[4]
@@ -81,7 +84,9 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
+髪と顎のボーンです
+ポージングでは使用しません
+![headBones](../blob/master/picts/6000_manual/0010_posing/0020_Layers/headBones.PNG?raw=true)
 
 
 * layers[5]
@@ -96,8 +101,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+未使用です
 
 * layers[6]
 <table>
@@ -111,8 +115,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+未使用です
 
 * layers[7]
 <table>
@@ -126,8 +129,7 @@
 </tr>
 </table>
 
-![](../blob/master/picts/6000_manual/0010_posing/0020_Layers/.PNG?raw=true)
-
+未使用です
 
 * layers[8]
 <table>
