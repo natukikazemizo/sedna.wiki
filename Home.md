@@ -1,6 +1,6 @@
 # β版古典的アニメ風動画作成環境のためのWiki
 ![Jump](wiki/animations/JumpToon.gif)
-![Version 0.26](blob/master/picts/0010_titles/v0000_26.png?raw=true)
+![Version 0.28](blob/master/picts/0010_titles/v0000_28.png?raw=true)
   
 ***
 
@@ -8,7 +8,7 @@
 
 ***
 
-[Ver0.27 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
+[Ver0.28 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/133993)
 
 ## 現在の作業：
