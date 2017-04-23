@@ -1,4 +1,4 @@
-# β版古典的アニメ風.blendファイルのためのWiki
+# β版古典的アニメ風動画作成環境のためのWiki
 ![Jump](wiki/animations/JumpToon.gif)
 ![Version 0.26](blob/master/picts/0010_titles/v0000_26.png?raw=true)
   
