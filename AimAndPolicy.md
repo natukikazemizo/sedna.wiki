@@ -9,7 +9,7 @@ When it was impossible of development continuously for some reason,
 I hope that somebody making NEXT VISION of my DREAM on Blender file.
 
 # 特記事項 Notice 
-* 表現のために，このプロジェクトは遠近法から逸脱するかもしれません。
+* 表現のために，このプロジェクトは遠近法から逸脱するかもしれません。  
 　For expression, this project may deviate from perspective.
 
 # 開発方針 Policy
