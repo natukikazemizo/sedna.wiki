@@ -8,7 +8,7 @@
 
 ***
 
-[Ver0.28 .blend ファイルを含む.zipファイルのダウンロードはこちらから  
+[最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/134556)
 
 ## 現在の作業：
