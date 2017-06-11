@@ -25,6 +25,10 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
    修正後の動作確認の自動化  
     *  達成率:5%  
 
+4. 使用者の反復利用に伴う学習を見越した控えめの自動化  
+    具体例はまだ無し
+    *  達成率:0%  
+
 # ネーミング規約 Naming Rules
 ## オブジェクト全般 Objects
  * 英語を使用する。
