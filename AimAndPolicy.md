@@ -17,7 +17,7 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
     英語圏のユーザに使用してもらいやすくするために、  
     全ての部品に平易で適切な英語を使用する  
     *  達成率:60%
-2. 修正/流量しやすくするためと、情報を一元管理するために、  
+2. 拡張性の高さを保つために，  
     リグ/Mesh/Action等のデータ要素の  
     結合度低下及び凝集度向上を図る。  
     *  達成率:30%  
