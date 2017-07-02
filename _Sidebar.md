@@ -19,7 +19,6 @@
 
 **Materials**
 * [テーマ](Motif)
-
-
+* [断念した機能](GiveUpIdeas)
 
 
