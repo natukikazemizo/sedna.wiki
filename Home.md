@@ -28,4 +28,4 @@ Get .blend file from this site](https://bowlroll.net/file/134556)
 |[周辺ツール](Tools)|本プロジェクトを作成するのに利用したツールを紹介します|
 |[履歴](History)|本プロジェクトの変更履歴です|
 |[Tips](Tips)|2Dアニメ風表現のためのノウハウ集です|
-|[不具合](Bugs)|本プロジェクトの既知の不具合です|
+|[不具合](../labels/bug)|本プロジェクトの既知の不具合です|
