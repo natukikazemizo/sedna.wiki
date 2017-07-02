@@ -1,2 +1,2 @@
 **aaa**
-[TEST](TEST)
+* [TEST](TEST)
