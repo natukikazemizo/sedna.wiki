@@ -11,7 +11,7 @@
 * [Tips](Tips)
 
 **Check Lists**
-* [アニメーションのチェックリスト](AnimationCheckList)
+* [アニメーション](Animation-Check-List)
 
 **Charactors**
 * [ドロシー](Dorothy)
