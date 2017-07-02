@@ -14,5 +14,8 @@
 
 
 **Charactors**
+* [ドロシー](Dorothy)
+* [ロリス](Loris)
+
 
 
