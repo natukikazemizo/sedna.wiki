@@ -21,7 +21,7 @@ Get .blend file from this site](https://bowlroll.net/file/134556)
 |[基本情報](basicInfo)|開発環境等を列挙しています|
 |[目標と開発方針](AimAndPolicy)|本プロジェクトの目標と開発方針です|
 |[マニュアル](Manual_JP)|公開中の.blendファイルの使い方です（更新が滞っています）|
-|[データ構造](Structure)|構成ファイルおよび.blendファイルのデータ構造を説明します|
+|[データ構造](Structure)|プロジェクトの構成ファイルおよび.blendファイルのデータ構造を説明します|
 |[使用技術](Technology)|本プロジェクトの.blendファイルで利用している技術を紹介します|
 |[FAQ](FAQ)|FAQです|
 |[参考情報](Reference)|本プロジェクトの作成のために利用した参考情報です|
