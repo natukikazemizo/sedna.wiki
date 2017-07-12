@@ -38,18 +38,12 @@
 ### Screen Layout
 ********************
  - 3D View Full  
-     煮詰まって見渡したい時に利用  
-     `上級者ならば確実に Shift + Space を利用するはず`
- - Angle Check Low  
-     複数の角度からの見栄えを確認しながら、
-     低い身長のキャラの顔を修正するのに活用している。  
-     `残念ながらVer0.04リリース時点では膝どころか虚空が映っている`
- - Angle Check Middle  
-     複数の角度からの見栄えを確認しながら、  
-     中程度の身長キャラの顔を修正するのに活用している。  
-     `残念ながらVer0.04リリース時点では膝ばかり映っている`
+     削除しました。
+     `Shift + Spaceで同じ効果を得られるはず`
  - Animation  
      Actionの整理用  
+ - BackGround  
+     背景のモデリング用
  - Camera  
      カメラ位置の操作用
  - Compositing  
@@ -60,21 +54,15 @@
  - Game Logic  
      ゲーム開発用  
      `私はゲーム開発はしないので使ったことがない`
- - Handler Editing  
-     Pythonによるフレームで駆動するハンドラの開発用  
  - Modeling  
      モデリング用  
  - Motion Tracking  
      実写の動きを取り込む際に利用するらしい  
  - Node Editing  
      ノードの開発用  
- - Posing Body  
- - Posing ClothWave  
- - Posing Face  
- - Posing Hair  
- - Posing Hands  
+ - Posing
      ポージング用  
- - Rendering  
+ - Render
      アニメーションのレンダリング用  
 
      `レンダリング高速化のために3DViewを隠している。 `    
