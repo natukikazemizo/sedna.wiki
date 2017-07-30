@@ -7,7 +7,8 @@
 
 ***
 
-[ドロシーの開発環境#0010](http://www.nicovideo.jp/watch/sm31660526)
+[ドロシーの開発環境#0010 ニコニコ動画版](http://www.nicovideo.jp/watch/sm31660526)  
+[ドロシーの開発環境#0010 youtube版](https://youtu.be/j0UhxwEl4is)
 
 [最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/134556)
