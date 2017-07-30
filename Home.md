@@ -14,8 +14,8 @@
 [最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/134556)
 
-## 現在の作業：
-１．マニュアルのブラッシュアップを予定しています。(2017/07/30) 
+## 今後の作業予定：
+[マイルストーン](https://github.com/natukikazemizo/sedna/milestones)
 
 |ページ|内容|
 |---|---|
