@@ -14,6 +14,9 @@
 [最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/134556)
 
+## 制限事項
+公開中ファイルのリグは未だ進化途上です。  
+
 ## 今後の作業予定：
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)
 
