@@ -1,5 +1,5 @@
 # 目標 Aim
-1. 16時間の作業で24分のアニメを作成出来るようにする 
+1. 16時間の作業で24分のアニメを作成出来るようにする。   
 Create 24 minutes Animation by 16 hour work.  
 2. プロジェクトを公開することによる、 私のBlender/SE技術の向上。  
 The improvement of my skill of Blender & System Development.  
