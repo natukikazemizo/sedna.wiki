@@ -18,6 +18,7 @@
  - 2Dアニメ風表現のための.blendファイル(Ver0.06～Ver0.13)  
  - Sedna (Ver0.05まで）
 
+# [3DCGでのアニメーションの要件定義](Animation-Requirement)
+
 # [アニメーション作成のフロー](flow)
 
-# [要件定義](Animation-Requirement)
