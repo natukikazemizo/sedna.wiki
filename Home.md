@@ -9,7 +9,7 @@
 
 ## 自主制作アニメーション：
 [ドロシーの開発環境#0010 ニコニコ動画版](http://www.nicovideo.jp/watch/sm31660526)  
-[ドロシーの開発環境#0010 youtube版](https://youtu.be/j0UhxwEl4is)
+[ドロシーの開発環境#0010 youtube版](https://youtu.be/j0UhxwEl4is)  
 [上記の動画ファイルに対応した.blendファイルはこちら](https://bowlroll.net/file/134556)
 
 [最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
