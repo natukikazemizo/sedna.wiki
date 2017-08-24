@@ -31,6 +31,10 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
     具体例はまだ無し
     *  達成率:0%  
 
+5. 物理学的な正しさよりも，レスポンスの速さを優先する。ただし，「映像作品」としての正しさからは逸脱しないように気を付ける。  
+    具体例はまだなし
+    *  達成率:0%  
+
 # ネーミング規約 Naming Rules
 ## オブジェクト全般 Objects
  * 英語を使用する。
