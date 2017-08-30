@@ -11,8 +11,11 @@ When it was impossible of development continuously for some reason,
 I hope that somebody making NEXT VISION of my DREAM on Blender file.
 
 # 特記事項 Notice 
-* 表現のために，このプロジェクトは遠近法から逸脱するかもしれません。  
-　For expression, this project may deviate from perspective.
+* 私が望む表現のために，このプロジェクトは遠近法から逸脱するかもしれません。  
+　For expression that I want, this project may deviate from perspective.  
+  
+* 本プロジェクトの内容が，素敵なアニメーションを作りたいあなたの助けになる事を，私は望んでいます。      
+  I hope that this project "Sedna" help who want to create wonderful ANIMATION.
 
 # 開発方針 Policy
 1. pythonでデータを扱いやすくしたり、  
