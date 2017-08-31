@@ -22,7 +22,7 @@
 * [断念した機能](GiveUpIdeas)
 
 **My Contents**
-* [ルール](MyRules)
+* [私の目標](MyTargets)
 * [学習事項](MyStudies)
 
 
