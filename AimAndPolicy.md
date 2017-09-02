@@ -3,6 +3,7 @@
 Create envilonment which can make 70% similar to classical cell animation, and try to 3DCG extention from there  
 拡張案1: 16時間の作業で24分のアニメを作成出来るようにする。     
 Plan 1: Create 24 minutes Animation by 16 hour work.  
+拡張案2: 科学的事実を戯画化する（例：物理的にはおかしいけど，面白い動きを積極的に導入する）
 2. プロジェクトを公開することによる、 私のBlender/SE技術の向上。  
 The improvement of my skill of Blender & System Development.  
 3. 私が何らかの理由で開発継続不能になった際に、  
