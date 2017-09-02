@@ -7,12 +7,18 @@
 * Python 3.x 系のコーディングスタイル  
 [未調査]()
 
+* 優秀なGitHubのサイトがどうなっているか，調べる   
+[Microsoft](https://github.com/Microsoft)  
+[ぬっち さん](https://github.com/nutti)  
+
+
+
+
+
 ### 各種素材
 * 適切な方法で背景素材を展開している人を探す      
 [未調査]()
 
-*      
-[未調査]()
 
 *      
 [未調査]()
