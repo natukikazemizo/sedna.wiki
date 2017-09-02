@@ -24,5 +24,5 @@
 **My Contents**
 * [私の目標](MyTargets)
 * [学習事項](MyStudies)
-
+* [各種調査](Research)
 
