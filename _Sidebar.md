@@ -21,6 +21,9 @@
 * [テーマ](Motif)
 * [断念した機能](GiveUpIdeas)
 
+**Test Arts**
+* [Testable Easily](TestableEasily)
+
 **My Contents**
 * [私の目標](MyTargets)
 * [学習事項](MyStudies)
