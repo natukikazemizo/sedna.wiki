@@ -23,6 +23,8 @@
 
 **Test Arts**
 * [Testable Easily](TestableEasily)
+* [チェックリスト](CheckList)
+
 
 **My Contents**
 * [私の目標](MyTargets)
