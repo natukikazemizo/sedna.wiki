@@ -13,7 +13,8 @@
 **Check Lists**
 * [アニメーション](Animation-Check-List)
 
-**Charactors**
+**Dorothy's DE**
+* [テーマ](DDEMotif)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
 
