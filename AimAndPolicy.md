@@ -60,3 +60,5 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
   末尾に_Dをつける。
  * 接尾語  
    .L .R .Fr .Bk .Top .Bot
+
+## ぼんやりした案
