@@ -17,6 +17,7 @@
 * [テーマ](DDEMotif)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
+* [DIS](DIS)
 * [検討中キャラ](DDECharactors)
 * [アイテム](DDEItems)
 * [舞台装置](DDEStageSettings)
