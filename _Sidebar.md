@@ -18,6 +18,8 @@
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
 * [検討中キャラ](DDECharactors)
+* [アイテム](DDEItems)
+* [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
 
 
