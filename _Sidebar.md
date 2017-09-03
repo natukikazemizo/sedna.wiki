@@ -17,6 +17,7 @@
 * [テーマ](DDEMotif)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
+* [検討中キャラ](DDECharactors)
 * [エフェクト](DDEEffects)
 
 
