@@ -17,6 +17,8 @@
 * [テーマ](DDEMotif)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
+* [エフェクト](DDEEffects)
+
 
 **Materials**
 * [テーマ](Motif)
