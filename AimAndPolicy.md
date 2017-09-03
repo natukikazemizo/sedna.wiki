@@ -61,4 +61,4 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
  * 接尾語  
    .L .R .Fr .Bk .Top .Bot
 
-## ぼんやりした案
+
