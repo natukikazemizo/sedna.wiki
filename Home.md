@@ -19,9 +19,9 @@ Get .blend file from this site](https://bowlroll.net/file/144092)
 公開中ファイルのリグ等は未だ進化途上です。 
 ポーズデータの下位互換は保証できませんので，ご容赦ください。
 
-## 今後の作業予定：
+## 今後の作業予定
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
-
+## 本プロジェクトについて
 |ページ|内容|
 |---|---|
 |[基本情報](basicInfo)|開発環境等を列挙しています|
