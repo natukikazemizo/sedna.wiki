@@ -22,7 +22,7 @@
 * [アイテム](DDEItems)
 * [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
-* [デザイン](DDEDesign)
+* [総合デザイン](DDEDesign)
 
 **Materials**
 * [テーマ](Motif)
