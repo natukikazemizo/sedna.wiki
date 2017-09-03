@@ -1,11 +1,6 @@
 # β版古典的アニメ風動画開発環境のためのWiki
 ![Jump](wiki/animations/JumpToon.gif)
-  
-***
-
-[その他のサンプルGifアニメーション](Sample_GifAnimation)    
-
-***
+[サンプルGifアニメーション](Sample_GifAnimation)    
 
 ## 自主制作アニメーション：
 [ドロシーの開発環境#0010 ニコニコ動画版](http://www.nicovideo.jp/watch/sm31660526)  
