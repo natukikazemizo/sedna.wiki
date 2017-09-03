@@ -13,6 +13,12 @@
 
 
 
+### 配色の蒐集      
+* [アニメカラー測定データ](http://www.nekomataya.info/teck_info/taiyo_color/)
+<!---
+* [未調査]()
+--->
+
 
 
 ### 各種素材
