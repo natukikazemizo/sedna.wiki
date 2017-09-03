@@ -14,7 +14,7 @@
 * [アニメーション](Animation-Check-List)
 
 **Dorothy's DE**
-* [テーマ](DDEMotif)
+* [テーマ](DDEMotif)(DDE用)
 * [ドロシー](Dorothy)
 * [ロリス](Loris)
 * [DIS](DIS)
@@ -25,7 +25,7 @@
 * [総合デザイン](DDEDesign)
 
 **Materials**
-* [テーマ](Motif)
+* [テーマ](Motif)(DDE以外用)
 * [断念した機能](GiveUpIdeas)
 
 **Test Arts**
