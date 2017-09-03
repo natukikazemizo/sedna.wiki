@@ -51,7 +51,7 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
  * 英語を使用する。
 
 ## 略称
- * DDE:ドロシーの開発環境 Dorothy's Development Environment
+ * DDE:****D****orothy's ****D****evelopment ****E****nvironment ドロシーの開発環境
 
 ## ボーン
  * ターゲットボーン  
