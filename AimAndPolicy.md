@@ -50,6 +50,9 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
 ## オブジェクト全般 Objects
  * 英語を使用する。
 
+## 略称
+ * DDE ドロシーの開発環境 Dorothy's Development Environment
+
 ## ボーン
  * ターゲットボーン  
   末尾に_Tをつける。
