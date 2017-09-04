@@ -23,6 +23,7 @@
 * [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
 * [総合デザイン](DDEDesign)
+* [自動中割り](DDEAutoBreakDown)
 * [コンポジット](DDEComposite)
 * [コントローラ](DDEController)
 
