@@ -23,7 +23,7 @@
 * [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
 * [総合デザイン](DDEDesign)
-* [コントローラ](DDEComposite)
+* [コンポジット](DDEComposite)
 * [コントローラ](DDEController)
 
 **Materials**
