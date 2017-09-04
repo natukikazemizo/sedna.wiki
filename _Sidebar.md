@@ -23,6 +23,7 @@
 * [舞台装置](DDEStageSettings)
 * [エフェクト](DDEEffects)
 * [総合デザイン](DDEDesign)
+* [コントローラ](DDEController)
 
 **Materials**
 * [テーマ](Motif)(DDE以外用)
