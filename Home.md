@@ -11,8 +11,11 @@
 Get .blend file from this site](https://bowlroll.net/file/144092)
 
 ## 制限事項
-公開中ファイルのリグ等は未だ進化途上です。 
+* Sednaのリグ等は未だ進化途上です。   
 ポーズデータの下位互換は保証できませんので，ご容赦ください。
+* Sednaの絵柄はアメリカ風になってくるのではないかと思います。  
+Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩するアニメが大好きで，大きな影響を受けています。
+
 
 ## 今後の作業予定
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
