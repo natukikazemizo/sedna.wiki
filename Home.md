@@ -10,7 +10,7 @@
 [最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
 Get .blend file from this site](https://bowlroll.net/file/144092)
 
-## ※※※制限事項※※※
+## <font color="Red">※※※制限事項※※※</font>
 * Sednaのリグ等は未だ進化途上です。   
 ポーズデータの下位互換は保証できませんので，ご容赦ください。
 * Sednaの絵柄はアメリカ風になってくるのではないかと思います。  
