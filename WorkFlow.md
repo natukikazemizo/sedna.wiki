@@ -1,3 +1,4 @@
 # 作業フロー
 
-.blendファイルよりpythonでCSVにデータ抽出⇒データの編集⇒pythonでデータを.blendファイルへ
+## nameの一意管理対策
+* blendファイルよりpythonでCSVにデータ抽出⇒データの編集⇒pythonでデータを.blendファイルへ
