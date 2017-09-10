@@ -27,7 +27,7 @@
 * [コンポジット](DDEComposite)
 * [コントローラ](DDEController)
 * [変形](DDETransformation)
-
+* [制御構造](DDEControlStructure)
 **Materials**
 * [テーマ](Motif)(DDE以外用)
 * [断念した機能](GiveUpIdeas)
