@@ -29,6 +29,7 @@
 * [コントローラ](DDEController)
 * [変形](DDETransformation)
 * [制御構造](DDEControlStructure)  
+* [バグ](DDEBugs)  
 
 **Materials**
 * [テーマ](Motif)(DDE以外用)
