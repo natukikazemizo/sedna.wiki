@@ -51,7 +51,8 @@
 [未調査]()
 
 * 蒸気機関の運用方法       
-[未調査]()
+ちょっと違うけど参考に  
+[蒸気エンジンの歴史](http://asait.world.coocan.jp/kuiper_belt/canal6/history_steam_engine.htm)
 
 *      
 [未調査]()
