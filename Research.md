@@ -35,7 +35,7 @@
 
 * 門野真理子 さん  
 とりあえず。
-[]()
+[UMA Hz](http://www.uma-hz.net/profile.html)
 
 
 ### 各種素材
