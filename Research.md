@@ -34,7 +34,6 @@
 > 「同じことは二度行わない」の信条
 
 * 門野真理子 さん  
-とりあえず。
 [UMA Hz](http://www.uma-hz.net/profile.html)
 
 
