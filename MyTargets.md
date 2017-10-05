@@ -24,7 +24,7 @@ Issuesで自分のための目標を管理するのは難しいので，wikiで�
 
 
 ## 雑想
-[雑想](../../sedna/tree/master/Sedna/doc/MyThought.md)
+[雑想](../../sedna/tree/master/Sedna/doc/wiki/MyThought.md)
 
 `雑想が目標に昇華される可能性があるので，ここに雑想を記す`
 
