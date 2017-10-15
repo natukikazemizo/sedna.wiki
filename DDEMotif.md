@@ -26,6 +26,7 @@
 |システムの可視化|pysonプログラムの可視化||
 |システムの可視化|機能とドキュメントのセット||
 |システムの可視化|戦闘機のHead Up Display的デザインを取り入れる||
+|システムの可視化|複数テーブルからの，データ抽出||
 |DIS&Dorothy|DIS+生身の腕の動作有無の組み合わせ||
 |DIS&Dorothy|DISを複数セット操作||
 |DIS&Dorothy|Dorothy with DIS VS 各種兵器||
