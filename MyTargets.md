@@ -23,7 +23,7 @@ Issuesで自分のための目標を管理するのは難しいので，wikiで�
 
 
 
-## [雑想](../../sedna_docs/blob/master/500_notes/MyThought.md)
+## [雑想](../../sedna_docs/blob/master/5000_notes/MyThought.md)
 
 
 
