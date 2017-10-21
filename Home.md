@@ -17,6 +17,7 @@ Get .blend file from this site](https://bowlroll.net/file/144092)
 Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩するアニメが大好きで，大きな影響を受けています。
 * 公開ファイルからは，著作権に抵触する可能性のあるファイルを除外しています。    
   【例】市販の楽譜を元に作成したmidiファイル，NASAの公開している惑星のテクスチャ
+* midiファイルからピアノのActionを生成するのにpythonのパッケージpretty_midiを使用しています。  
 
 ## 今後の作業予定
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
