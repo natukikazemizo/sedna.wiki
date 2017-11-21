@@ -54,6 +54,10 @@ I hope that somebody making NEXT VISION of my DREAM on Blender file.
     達成率の定量的な指標の作成が必要
     *  達成率:？%  
 
+9. アニメーションの材料の（何を材料とするか，定義の検討が必要）データライブラリ化  
+    達成率の定量的な指標の作成が必要
+    *  達成率:？%  
+
 
 # ネーミング規約 Naming Rules
 ## オブジェクト全般 Objects
