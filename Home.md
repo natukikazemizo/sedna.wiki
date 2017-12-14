@@ -3,12 +3,14 @@
 [サンプルGifアニメーション](Sample_GifAnimation)    
 
 ## 自主制作アニメーション：
-[ドロシーの開発環境#0010 ニコニコ動画版](http://www.nicovideo.jp/watch/sm31660526)  
-[ドロシーの開発環境#0010 youtube版](https://youtu.be/j0UhxwEl4is)  
-[上記の動画ファイルに対応した.blendファイルはこちら](https://bowlroll.net/file/134556)
+### ドロシーの開発環境#0020 "DUET" 曲目：宇宙戦艦ヤマト～オープニングテーマ～
+[ニコニコ動画版](https://t.co/Y8y2gcjrQ8)  
+[youtube版](https://t.co/eQK7ZWCr0Q)  
 
-[最新のVersionの.blend ファイルを含む.zipファイルのダウンロードはこちらから  
-Get .blend file from this site](https://bowlroll.net/file/144092)
+### ドロシーの開発環境#0010
+[ニコニコ動画版](http://www.nicovideo.jp/watch/sm31660526)  
+[youtube版](https://youtu.be/j0UhxwEl4is)  
+[上記の動画ファイルに対応した.blendファイルはこちら](https://bowlroll.net/file/134556)
 
 ## ※※※制限事項※※※
 * Sednaのリグ等は未だ進化途上です。   
