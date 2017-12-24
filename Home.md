@@ -24,12 +24,12 @@ Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩�
 ## 今後の作業予定
 [マイルストーン](https://github.com/natukikazemizo/sedna/milestones)を参照してください
 ## システム構成
-[システム構成](https://docs.google.com/presentation/d/1JgQaVYmk-JMiznoa0bGVD-wuJ9zwrB0QBWartSeHEcA/edit?usp=sharing)(外部サイト)
+[システム構成](https://docs.google.com/presentation/d/1JgQaVYmk-JMiznoa0bGVD-wuJ9zwrB0QBWartSeHEcA/edit?usp=sharing)(Googleスライド)
 ## タスク管理
-[タスク管理](https://docs.google.com/spreadsheets/d/1w9W4hoqAu6IpB3NDFco2QEChG7c-nqG_PMeA12Devko/edit?usp=sharing)(外部サイト)
+[タスク管理](https://docs.google.com/spreadsheets/d/1w9W4hoqAu6IpB3NDFco2QEChG7c-nqG_PMeA12Devko/edit?usp=sharing)(Googleスプレッドシート)
 
 ## 作業フロー
-[タスク管理](https://docs.google.com/presentation/d/1gLOSmgMw4CKVLyQoWX_xRpznKi7cTtODrJ4pYbKbfgk/edit?usp=sharing)
+[タスク管理](https://docs.google.com/presentation/d/1gLOSmgMw4CKVLyQoWX_xRpznKi7cTtODrJ4pYbKbfgk/edit?usp=sharing)(Googleスライド)
 
 ## 本プロジェクトについて
 |ページ|内容|
