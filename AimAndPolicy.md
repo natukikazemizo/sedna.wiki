@@ -9,9 +9,9 @@ Plan 1: Create 24 minutes Animation by 16 hour work.
 The improvement of my skill of Blender & System Development.  
 進捗率：定義不能
 3. 私が何らかの理由で開発継続不能になった際に、  
- 誰か（年齢性別国籍不問）がこの作りかけのプロジェクトの 続きを作成してくれること。  
+ あなたがこのプロジェクトを超える何かを創ってくれること。  
 When it was impossible of development continuously for some reason,  
-I hope that somebody making NEXT VISION of my DREAM on Blender file.
+I hope that you create anything which greater than my works.
 進捗率：10%（進捗率の根拠：Wikiページのわかりやすさ，.blendファイルの整理度，プロジェクト全体の英語対応度）
 
 # 特記事項 Notice 
