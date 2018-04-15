@@ -23,7 +23,7 @@ Natukikazemizo は1945年頃のアメリカの猫とネズミが仲良く喧嘩�
 
 ## 今後の作業予定
 2018/07/15 に 次回の短編アニメを公開予定
-[ドロシーの開発環境 #0030[スケジュール]シートを参照してください](https://docs.google.com/spreadsheets/d/1LNIvTehFkrCy4yKCg1GUygdJqgzFaAlVGfr02iVg37E/edit?usp=sharing)
+[ドロシーの開発環境 #0030[スケジュール]シート参照](https://docs.google.com/spreadsheets/d/1LNIvTehFkrCy4yKCg1GUygdJqgzFaAlVGfr02iVg37E/edit?usp=sharing)(Googleスプレッドシート)
 ## システム構成
 [システム構成](https://docs.google.com/presentation/d/1JgQaVYmk-JMiznoa0bGVD-wuJ9zwrB0QBWartSeHEcA/edit?usp=sharing)(Googleスライド)
 ## タスク管理
